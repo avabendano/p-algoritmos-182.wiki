@@ -1,14 +1,14 @@
-# git clone
+1. # git clone
 Se utiliza para crear el repositorio
 
-# git add .
+2. # git add .
 Se utiliza para agregar archivos
 
-# git commit -a -m"mensaje"
+3. # git commit -a -m"mensaje"
 Se utiliza para agregar modificaciones a un archivo
 
-# git push
+4. # git push
 Se utiliza para publicar las modificaciones en el repositorio
 
-# git pull
+5. # git pull
 Se utiliza para bajar las nuevas modificaciones de otras personas
