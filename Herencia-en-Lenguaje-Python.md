@@ -1,9 +1,9 @@
 Welcome to the p-algoritmos-182 wiki!
 
-#Tema:
+# Tema:
 
 
-#Desarrollo:
+# Desarrollo:
 
 
-#Conclusion:
+# Conclusion:
