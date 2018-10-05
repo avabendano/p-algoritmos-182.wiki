@@ -12,3 +12,5 @@
 
   # git pull
   * Se utiliza para bajar las nuevas modificaciones de otras personas
+
+![](https://github.com/avabendano/p-algoritmos-182/blob/master/imagenes/imagen1.png)
